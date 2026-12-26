@@ -111,9 +111,9 @@ If the defending Moonz is weak to the attack’s type, double the damage from st
 If the defending Moonz is resistant to the attack’s type, halve the damage and round down (0 damage becomes 1\)
 
 **Step 9: Apply Attack Effects**  
-If the attack hits, apply effects on the defending Moonz and the user, based on the attack’s description.
+If the attack hits, apply effects on the defending Moonz.
 
-If the attack misses, check whether there are effects on the user that trigger whether the attack missed.
+Effects on the user & allies apply no matter what, unless the attack states otherwise.
 
 **Step 10: Apply Conditions**  
 If the Moonz has a condition, its effect may trigger at the end of the turn. For example, damage over time (DoT) triggers at the end of the turn.
